@@ -26,7 +26,7 @@ author:
   avatar           : "zwh.png"
   name             : "Wenhao Zheng"
   pronouns         : # exam: "she/her"  
-  bio              : "PhD in the College of Computer Science, Sichuan University"
+  bio              : "Ph.D. Student at Sichuan University"
   location         : "Chengdu, China"
   employer         : "Sichuan University"
   uri              : # URL
@@ -39,6 +39,7 @@ author:
   inspire-hep      : # URL
   impactstory      : # URL
   orcid            : "https://orcid.org/0000-0002-4203-0852"
+  dblp             : "https://dblp.org/pid/135/7215-2.html"
   semantic         : "https://www.semanticscholar.org/author/Wenhao-Zheng/2335204982"
   ssrn             : # URL
   pubmed           : #
@@ -168,6 +169,8 @@ include:
 exclude:
   - _teaching/
   - _posts/
+  # Generated map from the unused sample talks.
+  - talkmap/
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache

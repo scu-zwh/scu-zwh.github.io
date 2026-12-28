@@ -19,17 +19,20 @@ News
 
 Selected Publications
 =====
-1.  *GraphCAD: Geometry-Aware Diffusion on Edge-Adjacency Graphs for CAD Generation* <br>
+1.  *[GraphCAD: Geometry-Aware Diffusion on Edge-Adjacency Graphs for CAD Generation](https://doi.org/10.1145/3767308.3836073)* <br>
 **Wenhao Zheng**, Xianggen Liu, Li Yue, Jiancheng Shi, Jiancheng Lv <br>
 Proceedings of the 34th ACM International Conference on Multimedia <br>
 ***ACM MM 2026, <span style="color:red">CCF-A</span>***
 
-1.  *ProtoDiff: Prototypical Diffusion Model for Few-Shot Molecular Image Generation* <br>
+1.  *[ProtoDiff: Prototypical Diffusion Model for Few-Shot Molecular Image Generation](https://doi.org/10.1109/TCBBIO.2025.3638310)* <br>
 **Wenhao Zheng**, Peidong Liu, Hanwen Zhang, Chenwei Sun, Xiong Deng, Xianggen Liu, Jiancheng Lv <br>
-IEEE transactions on computational biology and bioinformatics <br>
-***TCBB 2025, <span style="color:red">CCF-B, JCR Q1, IF=3.4</span>***
+IEEE Transactions on Computational Biology and Bioinformatics, 23(1): 224–235 <br>
+***TCBB 2026, <span style="color:red">CCF-B, JCR Q1, IF=3.4</span>***
 
-1.  *Target-Guided Bayesian Flow Networks for Quantitatively Constrained CAD Generation* <br>
+1.  *[Target-Guided Bayesian Flow Networks for Quantitatively Constrained CAD Generation](https://doi.org/10.1145/3746027.3755052)* <br>
 **Wenhao Zheng**, Chenwei Sun, Wenbo Zhang, Jiancheng Lv, Xianggen Liu <br>
 Proceedings of the 33rd ACM International Conference on Multimedia <br>
-***ACM MM 2025, <span style="color:red">CCF-A</span>***                  
+***ACM MM 2025, <span style="color:red">CCF-A</span>*** <br>
+[Code](https://github.com/scu-zwh/TGBFN)
+
+[View all publications](/publications/)
