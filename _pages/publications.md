@@ -43,4 +43,4 @@ Proceedings of the 33rd ACM International Conference on Multimedia <br>
 1.  <em><a href="https://doi.org/10.1093/bioinformatics/btae730" target="_blank" rel="noopener noreferrer">TargetSA: adaptive simulated annealing for target-specific drug design</a></em> <br>
 Zhe Xue, Chenwei Sun, **Wenhao Zheng**, Jiancheng Lv, Xianggen Liu <br>
 Bioinformatics <br>
-***Bioinformatics 2025, <span style="color:red">CCF-B, JCR Q1, IF=5.4</span>***
+***Bioinformatics 2025, <span style="color:red" title="CCF A according to the 2026 (7th edition) recommended list">CCF-A, JCR Q1, IF=5.4</span>***
