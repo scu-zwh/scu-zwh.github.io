@@ -30,7 +30,7 @@ IEEE Transactions on Computational Biology and Bioinformatics, 23(1): 224–235 
 1. *[Policy-Based Active Learning for Efficient Molecular Identification](https://doi.org/10.1021/acs.jcim.6c00474)* <br>
 Hanwen Zhang, Wencheng Liu, **Wenhao Zheng**, Ting Kang, Shilong Hu, Zhuang Miao, Jin Liu, Bowen Ke, Xianggen Liu, Jiancheng Lv <br>
 Journal of Chemical Information and Modeling, 66(10): 5851–5868 <br>
-***JCIM 2026***
+***JCIM 2026, <span style="color:red" title="2025 JCR data (2026 release): Q1 in Medicinal Chemistry and both Computer Science categories; Q2 in Multidisciplinary Chemistry">JCR Q1, IF=6.4</span>***
 
 2025
 ====
